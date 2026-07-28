@@ -1,0 +1,13 @@
+datasets==5.0.0
+transformers==4.44.2
+torch
+tensorflow
+tf-keras
+pandas
+matplotlib
+streamlit
+rouge-score
+nltk
+networkx
+sentencepiece
+accelerate
